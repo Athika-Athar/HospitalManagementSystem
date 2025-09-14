@@ -19,5 +19,4 @@ This is a simple **Java + MySQL project** that helps to manage patients, doctors
 3. Update your MySQL username and password inside the code.
 4. Compile and run the Java program.
 
-## Note
-- This is a beginner project for learning **Java + MySQL**.
+
